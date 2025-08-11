@@ -220,3 +220,923 @@ Aug 05, 2025 12:20:09 PM Main runnableTask
 INFO: Runnable task completed
 Aug 05, 2025 12:20:09 PM Main runnableTask
 INFO: Runnable task completed
+Aug 11, 2025 1:06:03 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:06:03 PM CallableTask call
+INFO: pool-1-thread-7 CallableTask completed
+Aug 11, 2025 1:06:03 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:06:03 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:06:03 PM RunnableTask run
+INFO: pool-1-thread-2 RunnableTask completed
+Aug 11, 2025 1:06:03 PM RunnableTask run
+INFO: pool-1-thread-1 RunnableTask completed
+Aug 11, 2025 1:06:03 PM RunnableTask run
+INFO: pool-1-thread-10 RunnableTask completed
+Aug 11, 2025 1:06:03 PM RunnableTask run
+INFO: pool-1-thread-4 RunnableTask completed
+Aug 11, 2025 1:06:03 PM CallableTask call
+INFO: pool-1-thread-8 CallableTask completed
+Aug 11, 2025 1:06:03 PM CallableTask call
+INFO: pool-1-thread-6 CallableTask completed
+Aug 11, 2025 1:06:03 PM CallableTask call
+INFO: pool-1-thread-9 CallableTask completed
+Aug 11, 2025 1:06:03 PM CallableTask call
+INFO: pool-1-thread-2 CallableTask completed
+Aug 11, 2025 1:06:03 PM CallableTask call
+INFO: pool-1-thread-1 CallableTask completed
+Aug 11, 2025 1:06:03 PM RunnableTask run
+INFO: pool-1-thread-7 RunnableTask completed
+Aug 11, 2025 1:06:03 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:06:03 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:06:03 PM RunnableTask run
+INFO: pool-1-thread-10 RunnableTask completed
+Aug 11, 2025 1:06:03 PM RunnableTask run
+INFO: pool-1-thread-4 RunnableTask completed
+Aug 11, 2025 1:06:03 PM RunnableTask run
+INFO: pool-1-thread-8 RunnableTask completed
+Aug 11, 2025 1:06:03 PM RunnableTask run
+INFO: pool-1-thread-6 RunnableTask completed
+Aug 11, 2025 1:06:04 PM CallableTask call
+INFO: pool-1-thread-2 CallableTask completed
+Aug 11, 2025 1:06:04 PM CallableTask call
+INFO: pool-1-thread-1 CallableTask completed
+Aug 11, 2025 1:06:04 PM CallableTask call
+INFO: pool-1-thread-7 CallableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:06:04 PM CallableTask call
+INFO: pool-1-thread-6 CallableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-10 RunnableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-4 RunnableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-8 RunnableTask completed
+Aug 11, 2025 1:06:04 PM CallableTask call
+INFO: pool-1-thread-1 CallableTask completed
+Aug 11, 2025 1:06:04 PM CallableTask call
+INFO: pool-1-thread-2 CallableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-7 RunnableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:06:04 PM CallableTask call
+INFO: pool-1-thread-10 CallableTask completed
+Aug 11, 2025 1:06:04 PM CallableTask call
+INFO: pool-1-thread-4 CallableTask completed
+Aug 11, 2025 1:06:04 PM CallableTask call
+INFO: pool-1-thread-8 CallableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-6 RunnableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-1 RunnableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-2 RunnableTask completed
+Aug 11, 2025 1:06:04 PM CallableTask call
+INFO: pool-1-thread-4 CallableTask completed
+Aug 11, 2025 1:06:04 PM CallableTask call
+INFO: pool-1-thread-8 CallableTask completed
+Aug 11, 2025 1:06:04 PM CallableTask call
+INFO: pool-1-thread-6 CallableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-7 RunnableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-10 RunnableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-1 RunnableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-2 RunnableTask completed
+Aug 11, 2025 1:06:04 PM CallableTask call
+INFO: pool-1-thread-6 CallableTask completed
+Aug 11, 2025 1:06:04 PM CallableTask call
+INFO: pool-1-thread-8 CallableTask completed
+Aug 11, 2025 1:06:04 PM CallableTask call
+INFO: pool-1-thread-7 CallableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-4 RunnableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-10 RunnableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:06:04 PM CallableTask call
+INFO: pool-1-thread-6 CallableTask completed
+Aug 11, 2025 1:06:04 PM CallableTask call
+INFO: pool-1-thread-2 CallableTask completed
+Aug 11, 2025 1:06:04 PM CallableTask call
+INFO: pool-1-thread-8 CallableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-1 RunnableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-7 RunnableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-4 RunnableTask completed
+Aug 11, 2025 1:06:04 PM CallableTask call
+INFO: pool-1-thread-3 CallableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-10 RunnableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:06:04 PM CallableTask call
+INFO: pool-1-thread-6 CallableTask completed
+Aug 11, 2025 1:06:04 PM CallableTask call
+INFO: pool-1-thread-2 CallableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-8 RunnableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-1 RunnableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-7 RunnableTask completed
+Aug 11, 2025 1:06:04 PM CallableTask call
+INFO: pool-1-thread-9 CallableTask completed
+Aug 11, 2025 1:06:04 PM CallableTask call
+INFO: pool-1-thread-10 CallableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-4 RunnableTask completed
+Aug 11, 2025 1:06:04 PM CallableTask call
+INFO: pool-1-thread-5 CallableTask completed
+Aug 11, 2025 1:06:04 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:07:20 PM CallableTask call
+INFO: pool-1-thread-7 CallableTask completed
+Aug 11, 2025 1:07:20 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:07:20 PM CallableTask call
+INFO: pool-1-thread-6 CallableTask completed
+Aug 11, 2025 1:07:20 PM RunnableTask run
+INFO: pool-1-thread-10 RunnableTask completed
+Aug 11, 2025 1:07:20 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:07:20 PM RunnableTask run
+INFO: pool-1-thread-4 RunnableTask completed
+Aug 11, 2025 1:07:20 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:07:20 PM CallableTask call
+INFO: pool-1-thread-8 CallableTask completed
+Aug 11, 2025 1:07:20 PM RunnableTask run
+INFO: pool-1-thread-1 RunnableTask completed
+Aug 11, 2025 1:07:20 PM RunnableTask run
+INFO: pool-1-thread-2 RunnableTask completed
+Aug 11, 2025 1:07:21 PM CallableTask call
+INFO: pool-1-thread-3 CallableTask completed
+Aug 11, 2025 1:07:21 PM CallableTask call
+INFO: pool-1-thread-10 CallableTask completed
+Aug 11, 2025 1:07:21 PM CallableTask call
+INFO: pool-1-thread-4 CallableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-7 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-6 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-1 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-8 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-2 RunnableTask completed
+Aug 11, 2025 1:07:21 PM CallableTask call
+INFO: pool-1-thread-10 CallableTask completed
+Aug 11, 2025 1:07:21 PM CallableTask call
+INFO: pool-1-thread-4 CallableTask completed
+Aug 11, 2025 1:07:21 PM CallableTask call
+INFO: pool-1-thread-7 CallableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:07:21 PM CallableTask call
+INFO: pool-1-thread-2 CallableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-6 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-8 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-1 RunnableTask completed
+Aug 11, 2025 1:07:21 PM CallableTask call
+INFO: pool-1-thread-10 CallableTask completed
+Aug 11, 2025 1:07:21 PM CallableTask call
+INFO: pool-1-thread-4 CallableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-7 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:07:21 PM CallableTask call
+INFO: pool-1-thread-1 CallableTask completed
+Aug 11, 2025 1:07:21 PM CallableTask call
+INFO: pool-1-thread-8 CallableTask completed
+Aug 11, 2025 1:07:21 PM CallableTask call
+INFO: pool-1-thread-5 CallableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-2 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-6 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-10 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-4 RunnableTask completed
+Aug 11, 2025 1:07:21 PM CallableTask call
+INFO: pool-1-thread-8 CallableTask completed
+Aug 11, 2025 1:07:21 PM CallableTask call
+INFO: pool-1-thread-5 CallableTask completed
+Aug 11, 2025 1:07:21 PM CallableTask call
+INFO: pool-1-thread-2 CallableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-7 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-1 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-6 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-10 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-4 RunnableTask completed
+Aug 11, 2025 1:07:21 PM CallableTask call
+INFO: pool-1-thread-5 CallableTask completed
+Aug 11, 2025 1:07:21 PM CallableTask call
+INFO: pool-1-thread-2 CallableTask completed
+Aug 11, 2025 1:07:21 PM CallableTask call
+INFO: pool-1-thread-3 CallableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-8 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-7 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-1 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-6 RunnableTask completed
+Aug 11, 2025 1:07:21 PM CallableTask call
+INFO: pool-1-thread-4 CallableTask completed
+Aug 11, 2025 1:07:21 PM CallableTask call
+INFO: pool-1-thread-2 CallableTask completed
+Aug 11, 2025 1:07:21 PM CallableTask call
+INFO: pool-1-thread-5 CallableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-10 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-8 RunnableTask completed
+Aug 11, 2025 1:07:21 PM RunnableTask run
+INFO: pool-1-thread-7 RunnableTask completed
+Aug 11, 2025 1:07:21 PM CallableTask call
+INFO: pool-1-thread-6 CallableTask completed
+Aug 11, 2025 1:07:22 PM RunnableTask run
+INFO: pool-1-thread-1 RunnableTask completed
+Aug 11, 2025 1:07:22 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:07:22 PM CallableTask call
+INFO: pool-1-thread-4 CallableTask completed
+Aug 11, 2025 1:07:22 PM CallableTask call
+INFO: pool-1-thread-2 CallableTask completed
+Aug 11, 2025 1:07:22 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:07:22 PM RunnableTask run
+INFO: pool-1-thread-10 RunnableTask completed
+Aug 11, 2025 1:07:22 PM CallableTask call
+INFO: pool-1-thread-6 CallableTask completed
+Aug 11, 2025 1:07:22 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:07:22 PM RunnableTask run
+INFO: pool-1-thread-8 RunnableTask completed
+Aug 11, 2025 1:07:22 PM CallableTask call
+INFO: pool-1-thread-1 CallableTask completed
+Aug 11, 2025 1:07:22 PM RunnableTask run
+INFO: pool-1-thread-7 RunnableTask completed
+Aug 11, 2025 1:07:22 PM CallableTask call
+INFO: pool-1-thread-9 CallableTask completed
+Aug 11, 2025 1:08:40 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:08:40 PM CallableTask call
+INFO: pool-1-thread-6 CallableTask completed
+Aug 11, 2025 1:08:40 PM RunnableTask run
+INFO: pool-1-thread-4 RunnableTask completed
+Aug 11, 2025 1:08:40 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:08:40 PM RunnableTask run
+INFO: pool-1-thread-2 RunnableTask completed
+Aug 11, 2025 1:08:40 PM RunnableTask run
+INFO: pool-1-thread-10 RunnableTask completed
+Aug 11, 2025 1:08:40 PM CallableTask call
+INFO: pool-1-thread-8 CallableTask completed
+Aug 11, 2025 1:08:40 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:08:40 PM CallableTask call
+INFO: pool-1-thread-7 CallableTask completed
+Aug 11, 2025 1:08:40 PM RunnableTask run
+INFO: pool-1-thread-1 RunnableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-9 CallableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-10 CallableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-2 CallableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-6 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-4 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-8 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-7 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-1 RunnableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-10 CallableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-2 CallableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-5 CallableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-1 CallableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-6 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-4 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-7 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-8 RunnableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-2 CallableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-10 CallableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-7 CallableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-3 CallableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-8 CallableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-1 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-6 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-4 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-10 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-2 RunnableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-3 CallableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-8 CallableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-1 CallableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-7 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-6 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-4 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-10 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-2 RunnableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-8 CallableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-1 CallableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-5 CallableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-7 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-6 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-4 RunnableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-2 CallableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-8 CallableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-1 CallableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-10 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-4 CallableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-7 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-6 RunnableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-2 CallableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-8 CallableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-1 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-10 RunnableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-7 CallableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-9 CallableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:08:41 PM CallableTask call
+INFO: pool-1-thread-6 CallableTask completed
+Aug 11, 2025 1:08:41 PM RunnableTask run
+INFO: pool-1-thread-4 RunnableTask completed
+Aug 11, 2025 1:12:49 PM CallableTask call
+INFO: pool-1-thread-6 CallableTask completed
+Aug 11, 2025 1:12:49 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:12:49 PM CallableTask call
+INFO: pool-1-thread-8 CallableTask completed
+Aug 11, 2025 1:12:49 PM RunnableTask run
+INFO: pool-1-thread-4 RunnableTask completed
+Aug 11, 2025 1:12:49 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:12:49 PM RunnableTask run
+INFO: pool-1-thread-2 RunnableTask completed
+Aug 11, 2025 1:12:49 PM ThreadTask run
+INFO: Thread-0 ThreadTask completed
+Aug 11, 2025 1:12:49 PM CallableTask call
+INFO: pool-1-thread-7 CallableTask completed
+Aug 11, 2025 1:12:49 PM RunnableTask run
+INFO: pool-1-thread-1 RunnableTask completed
+Aug 11, 2025 1:12:49 PM ThreadTask run
+INFO: Thread-1 ThreadTask completed
+Aug 11, 2025 1:12:49 PM ThreadTask run
+INFO: Thread-2 ThreadTask completed
+Aug 11, 2025 1:12:49 PM ThreadTask run
+INFO: Thread-3 ThreadTask completed
+Aug 11, 2025 1:12:49 PM CallableTask call
+INFO: pool-1-thread-4 CallableTask completed
+Aug 11, 2025 1:12:49 PM CallableTask call
+INFO: pool-1-thread-3 CallableTask completed
+Aug 11, 2025 1:12:49 PM CallableTask call
+INFO: pool-1-thread-2 CallableTask completed
+Aug 11, 2025 1:12:49 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:12:49 PM RunnableTask run
+INFO: pool-1-thread-10 RunnableTask completed
+Aug 11, 2025 1:12:49 PM RunnableTask run
+INFO: pool-1-thread-6 RunnableTask completed
+Aug 11, 2025 1:12:49 PM RunnableTask run
+INFO: pool-1-thread-8 RunnableTask completed
+Aug 11, 2025 1:12:49 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:12:49 PM ThreadTask run
+INFO: Thread-4 ThreadTask completed
+Aug 11, 2025 1:12:50 PM ThreadTask run
+INFO: Thread-5 ThreadTask completed
+Aug 11, 2025 1:12:50 PM ThreadTask run
+INFO: Thread-6 ThreadTask completed
+Aug 11, 2025 1:12:50 PM CallableTask call
+INFO: pool-1-thread-10 CallableTask completed
+Aug 11, 2025 1:12:50 PM CallableTask call
+INFO: pool-1-thread-6 CallableTask completed
+Aug 11, 2025 1:12:50 PM CallableTask call
+INFO: pool-1-thread-9 CallableTask completed
+Aug 11, 2025 1:12:50 PM RunnableTask run
+INFO: pool-1-thread-7 RunnableTask completed
+Aug 11, 2025 1:12:50 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:12:50 PM RunnableTask run
+INFO: pool-1-thread-1 RunnableTask completed
+Aug 11, 2025 1:12:50 PM RunnableTask run
+INFO: pool-1-thread-2 RunnableTask completed
+Aug 11, 2025 1:12:50 PM RunnableTask run
+INFO: pool-1-thread-4 RunnableTask completed
+Aug 11, 2025 1:12:50 PM ThreadTask run
+INFO: Thread-7 ThreadTask completed
+Aug 11, 2025 1:12:50 PM ThreadTask run
+INFO: Thread-8 ThreadTask completed
+Aug 11, 2025 1:12:50 PM ThreadTask run
+INFO: Thread-9 ThreadTask completed
+Aug 11, 2025 1:12:50 PM CallableTask call
+INFO: pool-1-thread-7 CallableTask completed
+Aug 11, 2025 1:12:50 PM CallableTask call
+INFO: pool-1-thread-3 CallableTask completed
+Aug 11, 2025 1:12:50 PM CallableTask call
+INFO: pool-1-thread-1 CallableTask completed
+Aug 11, 2025 1:12:50 PM RunnableTask run
+INFO: pool-1-thread-10 RunnableTask completed
+Aug 11, 2025 1:12:50 PM RunnableTask run
+INFO: pool-1-thread-8 RunnableTask completed
+Aug 11, 2025 1:12:50 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:12:50 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:12:50 PM RunnableTask run
+INFO: pool-1-thread-6 RunnableTask completed
+Aug 11, 2025 1:12:50 PM ThreadTask run
+INFO: Thread-10 ThreadTask completed
+Aug 11, 2025 1:12:50 PM ThreadTask run
+INFO: Thread-11 ThreadTask completed
+Aug 11, 2025 1:12:50 PM ThreadTask run
+INFO: Thread-12 ThreadTask completed
+Aug 11, 2025 1:12:50 PM CallableTask call
+INFO: pool-1-thread-10 CallableTask completed
+Aug 11, 2025 1:12:50 PM CallableTask call
+INFO: pool-1-thread-9 CallableTask completed
+Aug 11, 2025 1:12:50 PM CallableTask call
+INFO: pool-1-thread-8 CallableTask completed
+Aug 11, 2025 1:12:50 PM RunnableTask run
+INFO: pool-1-thread-4 RunnableTask completed
+Aug 11, 2025 1:12:50 PM RunnableTask run
+INFO: pool-1-thread-7 RunnableTask completed
+Aug 11, 2025 1:12:50 PM RunnableTask run
+INFO: pool-1-thread-2 RunnableTask completed
+Aug 11, 2025 1:12:50 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:12:50 PM RunnableTask run
+INFO: pool-1-thread-1 RunnableTask completed
+Aug 11, 2025 1:12:50 PM ThreadTask run
+INFO: Thread-13 ThreadTask completed
+Aug 11, 2025 1:12:51 PM ThreadTask run
+INFO: Thread-14 ThreadTask completed
+Aug 11, 2025 1:12:51 PM ThreadTask run
+INFO: Thread-15 ThreadTask completed
+Aug 11, 2025 1:12:51 PM CallableTask call
+INFO: pool-1-thread-7 CallableTask completed
+Aug 11, 2025 1:12:51 PM CallableTask call
+INFO: pool-1-thread-4 CallableTask completed
+Aug 11, 2025 1:12:51 PM CallableTask call
+INFO: pool-1-thread-2 CallableTask completed
+Aug 11, 2025 1:12:51 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:12:51 PM RunnableTask run
+INFO: pool-1-thread-6 RunnableTask completed
+Aug 11, 2025 1:12:51 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:12:51 PM RunnableTask run
+INFO: pool-1-thread-10 RunnableTask completed
+Aug 11, 2025 1:12:51 PM RunnableTask run
+INFO: pool-1-thread-8 RunnableTask completed
+Aug 11, 2025 1:12:51 PM ThreadTask run
+INFO: Thread-16 ThreadTask completed
+Aug 11, 2025 1:12:51 PM ThreadTask run
+INFO: Thread-17 ThreadTask completed
+Aug 11, 2025 1:12:51 PM ThreadTask run
+INFO: Thread-18 ThreadTask completed
+Aug 11, 2025 1:12:51 PM CallableTask call
+INFO: pool-1-thread-5 CallableTask completed
+Aug 11, 2025 1:12:51 PM CallableTask call
+INFO: pool-1-thread-6 CallableTask completed
+Aug 11, 2025 1:12:51 PM CallableTask call
+INFO: pool-1-thread-9 CallableTask completed
+Aug 11, 2025 1:12:51 PM RunnableTask run
+INFO: pool-1-thread-7 RunnableTask completed
+Aug 11, 2025 1:12:51 PM RunnableTask run
+INFO: pool-1-thread-1 RunnableTask completed
+Aug 11, 2025 1:12:51 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:12:51 PM RunnableTask run
+INFO: pool-1-thread-4 RunnableTask completed
+Aug 11, 2025 1:12:51 PM RunnableTask run
+INFO: pool-1-thread-2 RunnableTask completed
+Aug 11, 2025 1:12:51 PM ThreadTask run
+INFO: Thread-19 ThreadTask completed
+Aug 11, 2025 1:12:51 PM ThreadTask run
+INFO: Thread-20 ThreadTask completed
+Aug 11, 2025 1:12:51 PM ThreadTask run
+INFO: Thread-21 ThreadTask completed
+Aug 11, 2025 1:12:51 PM CallableTask call
+INFO: pool-1-thread-1 CallableTask completed
+Aug 11, 2025 1:12:51 PM CallableTask call
+INFO: pool-1-thread-7 CallableTask completed
+Aug 11, 2025 1:12:51 PM CallableTask call
+INFO: pool-1-thread-3 CallableTask completed
+Aug 11, 2025 1:12:51 PM RunnableTask run
+INFO: pool-1-thread-10 RunnableTask completed
+Aug 11, 2025 1:12:51 PM RunnableTask run
+INFO: pool-1-thread-8 RunnableTask completed
+Aug 11, 2025 1:12:51 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:12:51 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:12:51 PM RunnableTask run
+INFO: pool-1-thread-6 RunnableTask completed
+Aug 11, 2025 1:12:51 PM ThreadTask run
+INFO: Thread-22 ThreadTask completed
+Aug 11, 2025 1:12:52 PM ThreadTask run
+INFO: Thread-23 ThreadTask completed
+Aug 11, 2025 1:12:52 PM ThreadTask run
+INFO: Thread-24 ThreadTask completed
+Aug 11, 2025 1:12:52 PM CallableTask call
+INFO: pool-1-thread-9 CallableTask completed
+Aug 11, 2025 1:12:52 PM CallableTask call
+INFO: pool-1-thread-8 CallableTask completed
+Aug 11, 2025 1:12:52 PM CallableTask call
+INFO: pool-1-thread-10 CallableTask completed
+Aug 11, 2025 1:12:52 PM RunnableTask run
+INFO: pool-1-thread-2 RunnableTask completed
+Aug 11, 2025 1:12:52 PM RunnableTask run
+INFO: pool-1-thread-4 RunnableTask completed
+Aug 11, 2025 1:12:52 PM RunnableTask run
+INFO: pool-1-thread-1 RunnableTask completed
+Aug 11, 2025 1:12:52 PM RunnableTask run
+INFO: pool-1-thread-7 RunnableTask completed
+Aug 11, 2025 1:12:52 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:12:52 PM ThreadTask run
+INFO: Thread-25 ThreadTask completed
+Aug 11, 2025 1:12:52 PM ThreadTask run
+INFO: Thread-26 ThreadTask completed
+Aug 11, 2025 1:12:52 PM ThreadTask run
+INFO: Thread-27 ThreadTask completed
+Aug 11, 2025 1:12:52 PM CallableTask call
+INFO: pool-1-thread-7 CallableTask completed
+Aug 11, 2025 1:12:52 PM CallableTask call
+INFO: pool-1-thread-4 CallableTask completed
+Aug 11, 2025 1:12:52 PM CallableTask call
+INFO: pool-1-thread-3 CallableTask completed
+Aug 11, 2025 1:12:52 PM RunnableTask run
+INFO: pool-1-thread-8 RunnableTask completed
+Aug 11, 2025 1:12:52 PM RunnableTask run
+INFO: pool-1-thread-6 RunnableTask completed
+Aug 11, 2025 1:12:52 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:12:52 PM RunnableTask run
+INFO: pool-1-thread-10 RunnableTask completed
+Aug 11, 2025 1:12:52 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:12:52 PM ThreadTask run
+INFO: Thread-28 ThreadTask completed
+Aug 11, 2025 1:12:52 PM ThreadTask run
+INFO: Thread-29 ThreadTask completed
+Aug 11, 2025 1:21:37 PM CallableTask call
+INFO: pool-1-thread-6 CallableTask completed
+Aug 11, 2025 1:21:37 PM RunnableTask run
+INFO: pool-1-thread-1 RunnableTask completed
+Aug 11, 2025 1:21:37 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:21:37 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:21:37 PM ThreadTask run
+INFO: Thread-0 ThreadTask completed
+Aug 11, 2025 1:21:37 PM RunnableTask run
+INFO: pool-1-thread-4 RunnableTask completed
+Aug 11, 2025 1:21:37 PM CallableTask call
+INFO: pool-1-thread-8 CallableTask completed
+Aug 11, 2025 1:21:37 PM CallableTask call
+INFO: pool-1-thread-7 CallableTask completed
+Aug 11, 2025 1:21:37 PM RunnableTask run
+INFO: pool-1-thread-2 RunnableTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-1 ThreadTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-2 ThreadTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-4 CallableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-10 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-1 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-6 RunnableTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-3 ThreadTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-3 CallableTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-8 CallableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-4 ThreadTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-5 ThreadTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-7 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-2 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-4 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-10 RunnableTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-6 ThreadTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-1 CallableTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-6 CallableTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-3 CallableTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-7 ThreadTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-8 ThreadTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-8 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-7 RunnableTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-9 ThreadTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-2 RunnableTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-1 CallableTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-10 CallableTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-5 CallableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-4 RunnableTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-10 ThreadTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-11 ThreadTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-6 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-8 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-7 RunnableTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-2 CallableTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-1 CallableTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-10 CallableTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-12 ThreadTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-13 ThreadTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-14 ThreadTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-4 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-6 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-8 RunnableTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-7 CallableTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-9 CallableTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-15 ThreadTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-2 CallableTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-16 ThreadTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-17 ThreadTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-1 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-10 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-4 RunnableTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-18 ThreadTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-6 RunnableTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-7 CallableTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-3 CallableTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-8 CallableTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-19 ThreadTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-20 ThreadTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-2 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-1 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-10 RunnableTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-21 ThreadTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-5 RunnableTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-4 CallableTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-6 CallableTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-9 CallableTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-22 ThreadTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-23 ThreadTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-24 ThreadTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-8 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-7 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-2 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-1 RunnableTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-10 CallableTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-5 CallableTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-4 CallableTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-25 ThreadTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-26 ThreadTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-6 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-9 RunnableTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-27 ThreadTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-8 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-3 RunnableTask completed
+Aug 11, 2025 1:21:38 PM RunnableTask run
+INFO: pool-1-thread-7 RunnableTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-2 CallableTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-1 CallableTask completed
+Aug 11, 2025 1:21:38 PM CallableTask call
+INFO: pool-1-thread-10 CallableTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-28 ThreadTask completed
+Aug 11, 2025 1:21:38 PM ThreadTask run
+INFO: Thread-29 ThreadTask completed

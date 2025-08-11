@@ -1,46 +1,26 @@
 package com.solvd.wordsstat;
 
+import org.apache.commons.io.FileUtils;
+
 import java.awt.Desktop;
 import java.io.File;
 import java.io.IOException;
-import java.util.Map;
+import java.util.*;
 import java.util.logging.*;
+import java.util.logging.Formatter;
+import java.util.stream.Collectors;
 
 public class Main {
-
-    private static final Logger resultLogger = Logger.getLogger("ResultLogger");
-    private static final Logger errorLogger = Logger.getLogger("ErrorLogger");
-
+    private static final Logger RESULTS = Logger.getLogger("resultLogger");
+    private static final Logger ERRORS = Logger.getLogger("errorLogger");
     private static FileHandler resultFileHandler;
     private static FileHandler systemLogFileHandler;
 
     public static void main(String[] args) throws IOException {
-        setupLoggers();
-
-        File inputFile = new File("text.txt");
-        if (!inputFile.exists()) {
-            errorLogger.severe("File not found: " + inputFile.getAbsolutePath());
-            return;
-        }
-
-        Map<String, Integer> wordCount = WordsStat.countWords(inputFile);
-
-        wordCount.entrySet().stream()
-                .sorted(Map.Entry.<String, Integer>comparingByValue().reversed())
-                .forEach(entry -> resultLogger.info(entry.getKey() + ": " + entry.getValue()));
-
-        resultFileHandler.close();
-        systemLogFileHandler.close();
-
-        openResultFile();
-    }
-
-    private static void setupLoggers() throws IOException {
-        resultLogger.setUseParentHandlers(false);
-        errorLogger.setUseParentHandlers(false);
-
-        resultLogger.setLevel(Level.INFO);
-        errorLogger.setLevel(Level.INFO);
+        RESULTS.setUseParentHandlers(false);
+        ERRORS.setUseParentHandlers(false);
+        RESULTS.setLevel(Level.INFO);
+        ERRORS.setLevel(Level.INFO);
 
         resultFileHandler = new FileHandler("result.txt", false);
         resultFileHandler.setLevel(Level.INFO);
@@ -50,24 +30,49 @@ public class Main {
                 return record.getMessage() + System.lineSeparator();
             }
         });
-        resultLogger.addHandler(resultFileHandler);
+        RESULTS.addHandler(resultFileHandler);
 
         systemLogFileHandler = new FileHandler("WordsStat.log", false);
         systemLogFileHandler.setLevel(Level.INFO);
         systemLogFileHandler.setFormatter(new SimpleFormatter());
-        errorLogger.addHandler(systemLogFileHandler);
-    }
+        ERRORS.addHandler(systemLogFileHandler);
 
-    private static void openResultFile() {
+        File inputFile = new File("text.txt");
+        if (!inputFile.exists()) {
+            ERRORS.severe("File not found: " + inputFile.getAbsolutePath());
+            return;
+        }
+
+        String content = FileUtils.readFileToString(inputFile, "UTF-8");
+        String[] wordsArray = content.replaceAll("[^\\p{L}\\p{Nd}]+", " ")
+                .toLowerCase(Locale.ROOT).trim().split("\\s+");
+
+        Map<String, Integer> wordCountMap = Arrays.stream(wordsArray)
+            .collect(Collectors.toMap(
+                word -> word,
+                word -> 1,
+                Integer::sum
+            ));
+
+        LinkedHashSet<String> resultSet = wordCountMap.entrySet().stream()
+            .sorted(Map.Entry.<String, Integer>comparingByValue(Comparator.reverseOrder()))
+            .map(entry -> entry.getKey() + ": " + entry.getValue())
+            .collect(Collectors.toCollection(LinkedHashSet::new));
+
+        resultSet.forEach(RESULTS::info);
+
+        resultFileHandler.close();
+        systemLogFileHandler.close();
+
         try {
             File resultFile = new File("result.txt");
             if (resultFile.exists() && Desktop.isDesktopSupported()) {
                 Desktop.getDesktop().open(resultFile);
             } else {
-                errorLogger.warning("No result file is found");
+                ERRORS.warning("No result file is found");
             }
         } catch (IOException e) {
-            errorLogger.severe("Error opening: " + e.getMessage());
+            ERRORS.severe("Error opening result file: " + e.getMessage());
         }
     }
 }
