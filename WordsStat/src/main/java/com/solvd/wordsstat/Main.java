@@ -13,9 +13,9 @@ public class Main {
 
         String content = FileUtils.readFileToString(inputFile, StandardCharsets.UTF_8);
         String[] wordsArray = content.replaceAll("[^\\p{L}\\p{Nd}]+", " ")
-                                     .toLowerCase(Locale.ROOT)
-                                     .trim()
-                                     .split("\\s+");
+                 .toLowerCase(Locale.ROOT)
+                 .trim()
+                 .split("\\s+");
 
         Set<String> resultSet = Arrays.stream(wordsArray)
                 .collect(Collectors.groupingBy(words -> words, Collectors.summingInt(word -> 1)))
