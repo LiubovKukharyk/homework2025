@@ -10,7 +10,7 @@ public static void main(String[] args) {
         Stream.generate(() -> (Callable<?>) new CallableTask()).limit(3)
     ).forEach(exec::submit);
 
-    IntStream.range(0, 3).forEach(i -> new ThreadTask().start());
+   IntStream.range(0, 3).forEach(i -> new ThreadTask().start());
 
     exec.shutdown();
  }
